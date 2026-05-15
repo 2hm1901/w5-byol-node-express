@@ -69,6 +69,9 @@ Kết quả trả về đúng như local, chứng tỏ adapter hoạt động ch
 - API Gateway URL: https://kfwhyu3neb.execute-api.us-west-2.amazonaws.com
 
 ## Cold start
+Xem log cold start bằng lệnh:
+- `sam logs --stack-name byol-node-express --region us-west-2 -t`
+
 Từ log CloudWatch (dòng `REPORT` đầu tiên):
 - Init Duration: 278.12 ms
 
