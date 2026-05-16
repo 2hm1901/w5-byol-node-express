@@ -67,6 +67,7 @@ Kết quả trả về đúng như local, chứng tỏ adapter hoạt động ch
 
 ## Thông tin triển khai
 - API Gateway URL: https://kfwhyu3neb.execute-api.us-west-2.amazonaws.com
+![alt text](image.png)
 
 ## Cold start
 Xem log cold start bằng lệnh:
